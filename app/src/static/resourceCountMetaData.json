@@ -1,0 +1,48 @@
+{
+  "programs": [
+    {
+      "id": "DDe0tg4J3pj",
+      "name": "School Resource Count",
+      "shortName": "Resource Count",
+      "programType": "WITHOUT_REGISTRATION",
+      "onlyEnrollOnce": false,
+      "categoryCombo": { "id": "bjDvmb4bfuf" },
+      "organisationUnits": [
+        { "id": "tfip7hOsZct" },
+        { "id": "F7n2HVKrRsb" },
+        { "id": "xOLgbVpqO1W" },
+        { "id": "X7AII3mZYCo" },
+        { "id": "tyrNtCcYNBz" },
+        { "id": "Tbuf053wtv1" },
+        { "id": "IT3x07NwCxd" }
+      ]
+    }
+  ],
+  "programStages": [
+    {
+      "id": "xL5d21IaB54",
+      "name": "Annual Recount",
+      "repeatable": true,
+      "minDaysFromStart": 0,
+      "program": { "id": "DDe0tg4J3pj" },
+      "programStageDataElements": [
+        { "dataElement": { "id": "Tkt7Q54WtFn" }, "compulsory": false, "sortOrder": 1 },
+        { "dataElement": { "id": "oiWpqoC2bhK" }, "compulsory": false, "sortOrder": 2 },
+        { "dataElement": { "id": "yFg7edPn9Td" }, "compulsory": false, "sortOrder": 3 },
+        { "dataElement": { "id": "kfxwC8uXPFw" }, "compulsory": false, "sortOrder": 4 },
+
+        { "dataElement": { "id": "OssnOal5Wz9" }, "compulsory": false, "sortOrder": 5 },
+        { "dataElement": { "id": "nJrcLl1ctgD" }, "compulsory": false, "sortOrder": 6 },
+        { "dataElement": { "id": "mMAjM8I7HdT" }, "compulsory": false, "sortOrder": 7 },
+        { "dataElement": { "id": "YrsokpHgEcG" }, "compulsory": false, "sortOrder": 8 },
+        { "dataElement": { "id": "gmGnElbfXi8" }, "compulsory": false, "sortOrder": 9 },
+
+        { "dataElement": { "id": "N9gxiwOWHTa" }, "compulsory": false, "sortOrder": 10 },
+        { "dataElement": { "id": "oUt00jQHC6E" }, "compulsory": false, "sortOrder": 11 },
+        { "dataElement": { "id": "H4GyogYK3mC" }, "compulsory": false, "sortOrder": 12 },
+        { "dataElement": { "id": "EUcCvvuf1Xt" }, "compulsory": false, "sortOrder": 13 },
+        { "dataElement": { "id": "oG3HFQuggza" }, "compulsory": false, "sortOrder": 14 } 
+      ]
+    }
+  ]
+}

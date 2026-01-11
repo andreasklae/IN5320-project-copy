@@ -1,0 +1,44 @@
+{
+  "dataElements": [
+    {
+      "name": "Teachers - English",
+      "shortName": "Teachers - English",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "TRACKER",
+      "aggregationType": "SUM",
+      "zeroIsSignificant": false
+    },
+    {
+      "name": "Teachers - Maths",
+      "shortName": "Teachers - Maths",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "TRACKER",
+      "aggregationType": "SUM",
+      "zeroIsSignificant": false
+    },
+    {
+      "name": "Teachers - Science",
+      "shortName": "Teachers - Science",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "TRACKER",
+      "aggregationType": "SUM",
+      "zeroIsSignificant": false
+    },
+    {
+      "name": "Teachers - Integrated Science",
+      "shortName": "Teachers - Integrated Science",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "TRACKER",
+      "aggregationType": "SUM",
+      "zeroIsSignificant": false
+    },
+    {
+      "name": "Teachers - SES",
+      "shortName": "Teachers - SES",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "TRACKER",
+      "aggregationType": "SUM",
+      "zeroIsSignificant": false
+    }
+  ]
+}

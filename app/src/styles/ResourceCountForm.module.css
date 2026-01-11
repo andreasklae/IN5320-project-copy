@@ -1,0 +1,53 @@
+.card {
+    margin: 12px auto;
+}
+
+
+.positive {
+    color: greenyellow;
+}
+
+.negative {
+    color: rgb(250, 89, 89);
+}
+
+
+.tagRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.students {
+    display: inline-flex;
+    align-self: flex-start;
+    margin-top: 1rem;
+    border-radius: 4px;
+    border: 1px solid rgb(163, 163, 163);
+    padding: 12px;
+}
+
+.schoolInputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.school {
+    flex: 1 1 280px;
+}
+
+.dateInput {
+    flex: 1 1 250px;
+}
+
+.successActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
